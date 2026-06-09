@@ -1,1 +1,3 @@
-console.log("It's connected");
+import { renderHomePage } from "./home.js";
+
+renderHomePage();
