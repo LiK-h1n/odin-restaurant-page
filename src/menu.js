@@ -1,6 +1,12 @@
 function renderMenuPage() {
   const contentDiv = document.querySelector("#content");
   contentDiv.replaceChildren();
+  const homeBtn = document.querySelector("#home-btn");
+  homeBtn.classList.remove("active");
+  const menuBtn = document.querySelector("#menu-btn");
+  menuBtn.className = "active";
+  const contBtn = document.querySelector("#contact-btn");
+  contBtn.classList.remove("active");
 
   const titleDiv = document.createElement("div");
   titleDiv.className = "menu-title-section";

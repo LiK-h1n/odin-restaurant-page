@@ -1,6 +1,12 @@
 function renderContactPage() {
   const contentDiv = document.querySelector("#content");
   contentDiv.replaceChildren();
+  const homeBtn = document.querySelector("#home-btn");
+  homeBtn.classList.remove("active");
+  const menuBtn = document.querySelector("#menu-btn");
+  menuBtn.classList.remove("active");
+  const contBtn = document.querySelector("#contact-btn");
+  contBtn.className = "active";
 
   const titleDiv = document.createElement("div");
   titleDiv.className = "contact-title-section";
@@ -30,7 +36,8 @@ function renderContactPage() {
     groupDiv.className = "form-group";
     const inpLabel = document.createElement("label");
     inpLabel.setAttribute("for", inputAttribute[1]);
-    inpLabel.textContent = inputAttribute[1].charAt(0).toUpperCase() + inputAttribute[1].slice(1);
+    inpLabel.textContent =
+      inputAttribute[1].charAt(0).toUpperCase() + inputAttribute[1].slice(1);
     const input = document.createElement("input");
     input.setAttribute("type", inputAttribute[0]);
     input.setAttribute("id", inputAttribute[1]);
@@ -42,7 +49,7 @@ function renderContactPage() {
   });
 
   const groupDiv = document.createElement("div");
-  groupDiv.className = "form-group";  
+  groupDiv.className = "form-group";
   const inpLabel = document.createElement("label");
   inpLabel.setAttribute("for", "message");
   inpLabel.textContent = "Message";
