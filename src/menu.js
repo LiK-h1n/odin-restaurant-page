@@ -1,3 +1,10 @@
+import menu1 from "./menu1.jpg";
+import menu2 from "./menu2.jpg";
+import menu3 from "./menu3.jpg";
+import menu4 from "./menu4.jpg";
+import menu5 from "./menu5.jpg";
+import menu6 from "./menu6.jpg";
+
 function renderMenuPage() {
   const contentDiv = document.querySelector("#content");
   contentDiv.replaceChildren();
@@ -26,21 +33,37 @@ function renderMenuPage() {
       "The PR Breaker Burger",
       " Double lean-beef patty, turkey bacon, and zero-calorie BBQ sauce on a protein bun.",
       "$14.99",
+      menu1,
     ],
     [
       "Anabolic Chicken Bowl",
       "12oz of grilled chicken breast, sweet potato mash, and steamed broccoli.",
       "$12.50",
+      menu2,
     ],
     [
       "Whey Protein Pancakes",
       "Stack of 4 fluffy oat-and-whey pancakes drizzled with sugar-free maple syrup.",
       "$10.00",
+      menu3,
     ],
     [
       "The Cut Salad",
       "Mixed greens, spinach, grilled tofu, and a light vinaigrette dressing.",
       "$11.00",
+      menu4,
+    ],
+    [
+      "The Iron Steak Plate",
+      "8oz grass-fed sirloin, roasted asparagus, and a side of jasmine rice for those clean carb gains.",
+      "$18.50",
+      menu5,
+    ],
+    [
+      "Post-Workout Pump Shake",
+      "Double scoop vanilla whey, creatine, frozen bananas, and almond milk blended thick.",
+      "$8.00",
+      menu6,
     ],
   ];
 
@@ -49,17 +72,18 @@ function renderMenuPage() {
     itemDiv.className = "menu-item";
     const photoDiv = document.createElement("div");
     photoDiv.className = "item-photo-frame";
-    photoDiv.textContent = "Photo Placeholder";
+    const itemImg = document.createElement("img");
+    itemImg.src = item[3];
     const itemH3 = document.createElement("h3");
     itemH3.className = "item-title";
     const itemP = document.createElement("p");
     itemP.className = "item-description";
     const priceP = document.createElement("p");
     priceP.className = "item-price";
-
     itemH3.textContent = item[0];
     itemP.textContent = item[1];
     priceP.textContent = item[2];
+    photoDiv.appendChild(itemImg);
     itemDiv.appendChild(photoDiv);
     itemDiv.appendChild(itemH3);
     itemDiv.appendChild(itemP);

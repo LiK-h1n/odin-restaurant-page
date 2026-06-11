@@ -1,3 +1,5 @@
+import contactPic from "./contact.jpg";
+
 function renderContactPage() {
   const contentDiv = document.querySelector("#content");
   contentDiv.replaceChildren();
@@ -66,7 +68,9 @@ function renderContactPage() {
   imgDiv.className = "contact-image-container";
   const photoDiv = document.createElement("div");
   photoDiv.className = "contact-photo-placeholder";
-  photoDiv.textContent = "Photo Placeholder";
+  const contactImg = document.createElement("img");
+  contactImg.src = contactPic;
+  photoDiv.appendChild(contactImg);
   imgDiv.appendChild(photoDiv);
   groupDiv.appendChild(inpLabel);
   groupDiv.appendChild(textarea);

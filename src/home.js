@@ -1,3 +1,8 @@
+import pic1 from "./bodybuilding1.jpg";
+import pic2 from "./bodybuilding2.jpg";
+import pic3 from "./bodybuilding3.jpg";
+import pic4 from "./bodybuilding4.jpg";
+
 function renderHomePage() {
   const contentDiv = document.querySelector("#content");
   contentDiv.replaceChildren();
@@ -67,16 +72,24 @@ function renderHomePage() {
   gridCont.className = "grid-container";
   const imgPlace1 = document.createElement("div");
   imgPlace1.className = "image-placeholder";
-  imgPlace1.textContent = "image 1";
+  const img1 = document.createElement("img");
+  img1.src = pic1;
   const imgPlace2 = document.createElement("div");
   imgPlace2.className = "image-placeholder";
-  imgPlace2.textContent = "image 2";
+  const img2 = document.createElement("img");
+  img2.src = pic2;
   const imgPlace3 = document.createElement("div");
   imgPlace3.className = "image-placeholder";
-  imgPlace3.textContent = "image 3";
+  const img3 = document.createElement("img");
+  img3.src = pic3;
   const imgPlace4 = document.createElement("div");
   imgPlace4.className = "image-placeholder";
-  imgPlace4.textContent = "image 4";
+  const img4 = document.createElement("img");
+  img4.src = pic4;
+  imgPlace1.appendChild(img1);
+  imgPlace2.appendChild(img2);
+  imgPlace3.appendChild(img3);
+  imgPlace4.appendChild(img4);
   gridCont.appendChild(imgPlace1);
   gridCont.appendChild(imgPlace2);
   gridCont.appendChild(imgPlace3);
