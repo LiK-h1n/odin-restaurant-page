@@ -1,7 +1,7 @@
-import pic1 from "./bodybuilding1.jpg";
-import pic2 from "./bodybuilding2.jpg";
-import pic3 from "./bodybuilding3.jpg";
-import pic4 from "./bodybuilding4.jpg";
+import pic1 from "./images/bodybuilding1.jpg";
+import pic2 from "./images/bodybuilding2.jpg";
+import pic3 from "./images/bodybuilding3.jpg";
+import pic4 from "./images/bodybuilding4.jpg";
 
 function renderHomePage() {
   const contentDiv = document.querySelector("#content");

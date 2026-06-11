@@ -1,4 +1,4 @@
-import contactPic from "./contact.jpg";
+import contactPic from "./images/contact.jpg";
 
 function renderContactPage() {
   const contentDiv = document.querySelector("#content");
